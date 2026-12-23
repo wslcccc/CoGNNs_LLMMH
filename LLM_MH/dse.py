@@ -250,9 +250,9 @@ class GNNModel():
                             curr_result.res_util[target_name] = out_value
                         else:
                             raise NotImplementedError()
-                    quality = self.perf_as_quality(curr_result)
+                    curr_result.perf = self.perf_as_quality(curr_result)
                     curr_result.area = 1 / self.quantify_util(curr_result)
-                    curr_result.quality = max(quality, curr_result.area)
+                    curr_result.quality = (curr_result.area + curr_result.perf) / 2
                     max_utils = config['max-util']
                     results.append(curr_result)
             elif mode == 'class':
