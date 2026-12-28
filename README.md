@@ -27,7 +27,8 @@ This project is an automated framework. By using GNNs as an alternative model to
 |   +--model_parse.py
 |--dse_database                    # database, graphs, codes to generate/analyze them
 |--LLM_MH                          # the algorithm details of the LLMMH framework and the LLM call code
-|   +--dse.py
+|   +--dse.py                      # experimental version
+|   +--dse_dominate.py             # the version of the dominance relationship among algorithms used in the experiment
 |   +--LLM.py
 |--src                             # the source codes for defining and training the model and running the DSE
 |   +--config.py
